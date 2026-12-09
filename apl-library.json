@@ -1,20 +1,20 @@
 {
-  "name": "tablib",
-  "package": "tablib",
-  "version": "1.0.0",
-  "title": "مكتبة tablib — مكتبة tablib للغة APL للغة APL",
-  "description": "مكتبة tablib للغة APL. كلمات عربية للغة APL تلف حزمة tablib.",
-  "entry": "tablib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tablib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tablib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tablib"
+ "name": "tablib",
+ "package": "tablib",
+ "version": "1.0.0",
+ "title": "مكتبة tablib للغة APL",
+ "description": "مكتبة tablib للغة APL. كلمات عربية للغة APL تلف حزمة tablib.",
+ "entry": "tablib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tablib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tablib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tablib"
 }
